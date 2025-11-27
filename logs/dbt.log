@@ -1,0 +1,67 @@
+[0m20:36:53.815527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C5CF3A8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C5C7CFBC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C5C3718E0>]}
+
+
+============================== 20:36:53.819603 | a20a967b-7830-4179-a530-e1da1072d4c4 ==============================
+[0m20:36:53.819603 [info ] [MainThread]: Running with dbt=1.10.13
+[0m20:36:53.820755 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'log_format': 'default', 'use_colors': 'True', 'write_json': 'True', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\.dbt', 'invocation_command': 'dbt init', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m20:37:10.517836 [debug] [MainThread]: Starter project path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Lib\site-packages\dbt\include\starter_project
+[0m20:37:10.547798 [info ] [MainThread]: 
+Your new dbt project "ecom_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:37:10.547798 [info ] [MainThread]: Setting up your profile.
+[0m20:40:16.174597 [info ] [MainThread]: Profile ecom_analytics written to C:\Users\diptinder.chhabra\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m20:40:16.174597 [debug] [MainThread]: Command `dbt init` succeeded at 20:40:16.174597 after 202.53 seconds
+[0m20:40:16.177041 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C595ABD70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C5EBE78F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027C5EC19100>]}
+[0m20:40:16.178057 [debug] [MainThread]: Flushing usage events
+[0m20:40:16.795569 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:50:40.915355 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000176C7D6D880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000176C7BA4320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000176C5DB1820>]}
+
+
+============================== 09:50:40.921110 | 84bafb15-181a-4a3f-9324-e889adacae98 ==============================
+[0m09:50:40.921110 [info ] [MainThread]: Running with dbt=1.10.13
+[0m09:50:40.921110 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'log_format': 'default', 'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\diptinder.chhabra\\courses\\evaluation\\ecom_analytics', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m09:50:40.944180 [info ] [MainThread]: dbt version: 1.10.13
+[0m09:50:40.944180 [info ] [MainThread]: python version: 3.12.7
+[0m09:50:40.944180 [info ] [MainThread]: python path: C:\Users\diptinder.chhabra\courses\dbtlearning\dbtenv\Scripts\python.exe
+[0m09:50:40.944180 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m09:50:40.948959 [info ] [MainThread]: Using profiles dir at C:\Users\diptinder.chhabra\courses\evaluation\ecom_analytics
+[0m09:50:40.948959 [info ] [MainThread]: Using profiles.yml file at C:\Users\diptinder.chhabra\courses\evaluation\ecom_analytics\profiles.yml
+[0m09:50:40.948959 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\diptinder.chhabra\courses\evaluation\ecom_analytics\dbt_project.yml
+[0m09:50:40.952060 [info ] [MainThread]: Configuration:
+[0m09:50:40.952060 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m09:50:40.953851 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:50:40.953851 [info ] [MainThread]: Required dependencies:
+[0m09:50:40.953851 [debug] [MainThread]: Executing "git --help"
+[0m09:50:41.058809 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:50:41.058809 [debug] [MainThread]: STDERR: "b''"
+[0m09:50:41.058809 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:50:41.058809 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m09:50:41.058809 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:50:41.058809 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'ecom_analytics' does not have a target named 'UAT'. The valid target names for this profile are:
+   - dev
+
+
+[0m09:50:41.058809 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\diptinder.chhabra\courses\evaluation\ecom_analytics\dbt_project.yml> not found
+
+[0m09:50:41.058809 [debug] [MainThread]: Command `dbt debug` failed at 09:50:41.058809 after 0.38 seconds
+[0m09:50:41.058809 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000176C7D6D880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000176C7FEFDA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000176C7FEC650>]}
+[0m09:50:41.058809 [debug] [MainThread]: Flushing usage events
+[0m09:50:41.723502 [debug] [MainThread]: An error was encountered while trying to flush usage events

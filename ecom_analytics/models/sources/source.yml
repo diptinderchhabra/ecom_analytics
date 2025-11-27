@@ -1,0 +1,19 @@
+sources:
+  - name: ecommerce
+    schema: bronze_ecommerce
+
+    tables:
+      - name: users
+        identifier: users
+      
+      - name: products
+        identifier: products
+        
+      - name: orders
+        identifier: orders
+      
+      - name: order_items
+        identifier: order_items
+
+      - name: currency_rates
+        identifier: currency_rates

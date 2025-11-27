@@ -1,0 +1,23 @@
+ecom_analytics:
+  outputs:
+    DEV:
+      account: nmbzhvn-nc76913
+      database: DEV
+      password: dbtPassword123
+      role: TRANSFORM
+      schema: BRONZE_ECOMMERCE
+      threads: 4
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+    UAT:
+      account: nmbzhvn-nc76913
+      database: UAT
+      password: dbtPassword123
+      role: TRANSFORM
+      schema: BRONZE_ECOMMERCE
+      threads: 4
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+  target: DEV
